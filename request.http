@@ -1,0 +1,29 @@
+### 1. GET semua
+GET http://localhost:3000/api/items
+
+### 2. GET by id
+GET http://localhost:3000/api/items/1
+
+### 3. POST
+POST http://localhost:3000/api/items
+Content-Type: application/json
+
+{ "nama": "Keyboard", "harga": 300000 }
+
+### 4. PUT
+PUT http://localhost:3000/api/items/1
+Content-Type: application/json
+
+{ "harga": 7500000 }
+
+### 5. DELETE
+DELETE http://localhost:3000/api/items/2
+
+### 6. Error 404
+GET http://localhost:3000/api/items/99
+
+### 7. Error 400
+POST http://localhost:3000/api/items
+Content-Type: application/json
+
+{}
